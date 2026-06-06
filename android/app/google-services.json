@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "988965669154",
+    "project_id": "second-brain-90ce8",
+    "storage_bucket": "second-brain-90ce8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:988965669154:android:2718a44095dddf3664fd7b",
+        "android_client_info": {
+          "package_name": "com.example.werehtep1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZdZoMHTnVw_c-su1R-VolLrOna_ottiY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
